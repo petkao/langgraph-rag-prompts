@@ -1,0 +1,16 @@
+[project]
+name = "langgraph-rag-prompts"
+version = "0.1.0"
+description = "Prompt engineering patterns for stateful LangGraph RAG agents"
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph>=0.2.0",
+    "langchain-core>=0.3.0",
+    "langchain-openai>=0.2.0",
+    "pydantic>=2.0.0",
+    "python-dotenv>=1.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
